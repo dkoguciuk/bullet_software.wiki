@@ -53,6 +53,11 @@ You can run hand control of the Bullet robot in gazebo simultor with the followi
 * Michał Sasim [[LinkedIn](http://www.linkedin.com/in/michał-sasim-51b35877)]
 * Dariusz Napłoszek [[LinkedIn](http://www.linkedin.com/in/dariusz-napłoszek-012a0a95)]
 
+# Institutions involved
+
+* [WUTRobotics Research Group](http://wutrobotics.mchtr.pw.edu.pl)
+* [Robomatic Scientific Society](http://robomatic.org/)  
+
 # License
 
 "THE BEER-WARE LICENSE" (Revision 42):  
