@@ -29,6 +29,10 @@ This is the main program in this module implementing the basic functionality of 
     _kinematics_description/leg_y_pos_in_root_frame_
     _kinematics_description/leg_angle_in_root_frame_
 
+1. Launches  
+
+    _bullet_kinematics.launch_
+
 # Usage
 
 `roslaunch bullet_kinematics bullet_kinematics.launch`
