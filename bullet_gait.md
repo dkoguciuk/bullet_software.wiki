@@ -10,7 +10,9 @@ This is the main program in this module implementing the basic functionality of 
 
 1. ### Subscribed Topics  
 
-    _teleop/body_relative_ (geometry_msgs::Twist) - the requested relative pose change of the robot
+    _teleop/body_relative_ (geometry_msgs::Twist) - the requested relative pose change of the robot  
+    _teleop/body_position_ (geometry_msgs::Twist) - TBA  
+    _teleop/body_orientation_ (geometry_msgs::Twist) - TBA  
 
 1. ### Published Topics  
 
