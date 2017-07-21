@@ -18,16 +18,16 @@ This is the main program in this module implementing the basic functionality of 
 
 1. ### Services  
 
-    _solve_fwd_  
-    _zero_joints_  
-    _convert_frame_  
+    _solve_fwd_ - TBA  
+    _zero_joints_ - TBA  
+    _convert_frame_ - TBA  
 
 1. ### Parameters  
 
-    _kinematics_description/leg_segment_lenghts_
-    _kinematics_description/leg_x_pos_in_root_frame_
-    _kinematics_description/leg_y_pos_in_root_frame_
-    _kinematics_description/leg_angle_in_root_frame_
+    _kinematics_description/leg_segment_lenghts_ - TBA  
+    _kinematics_description/leg_x_pos_in_root_frame_ - TBA  
+    _kinematics_description/leg_y_pos_in_root_frame_ - TBA  
+    _kinematics_description/leg_angle_in_root_frame_ - TBA  
 
 1. ### Launches  
 
