@@ -18,9 +18,9 @@ This is the main program in this module implementing the basic functionality of 
 
 1. Services
 
-    _solve_fwd_
-    _zero_joints_
-    _convert_frame_
+    _solve_fwd_  
+    _zero_joints_  
+    _convert_frame_  
 
 1. Parameters
 
