@@ -30,7 +30,7 @@ A big part of a robot is a program on low-level robot driver (STM board). We've 
 The software is written mostly in C++ using ROS framework. It is dedicated to RaspberryPi board, but one can launch some modules from the PC as well. The software is divided into the following modules:
 * ******bullet_core****** - just some simple help methods used in other modules
 * ******bullet_description****** - module containing the URDF description of the robot and ROS-launches to load it and display in RViz
-* ******bullet_driver****** - module implementing communication with STMBoard using SPI
+* ******[[bullet_driver]]****** - module implementing communication with STMBoard using SPI
 * ******bullet_gait****** - module implementing different types of walking styles
 * ******bullet_kinematics****** - module implementing kinematics of the robot (simple and inverted)
 * ******bullet_simulator****** - module allowing to simulate Bullet robot using gazebo
