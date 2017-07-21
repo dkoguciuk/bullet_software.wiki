@@ -22,4 +22,4 @@ This node is used to translate the output from the bullet_kinematics module into
 
 # Usage
 
-    roslaunch bullet_simulator bullet_simulator.launch
+`roslaunch bullet_simulator bullet_simulator.launch`
