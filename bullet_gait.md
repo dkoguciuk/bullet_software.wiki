@@ -16,7 +16,7 @@ This is the main program in this module implementing the basic functionality of 
 
 1. ### Published Topics  
 
-    _joint_goals_ (bullet_kinematics::RobotPose) - the calculated pose of the robot
+    _robot_pose_ (bullet_kinematics::RobotPose) - the calculated pose of the robot
 
 1. ### Services  
 
